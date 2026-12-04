@@ -1,0 +1,8 @@
+{
+  "manifestVersion": 1,
+  "id": "flymby.music-mv-search",
+  "name": "MV搜索插件",
+  "type": "music_mv_search",
+  "version": "1.0.0",
+  "description": "开启后，在音乐播放页查询并播放网易云音乐公开 MV。"
+}
